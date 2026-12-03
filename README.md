@@ -2,6 +2,8 @@
 
 A private location-sharing app for couples. See your partner on a map, a compass heart that always points to them, and poke them to say you're thinking of them.
 
+**Status:** personal prototype. The repository contains implementation and historical testing/submission notes; this page does not claim a current App Store release or availability of the old hosted backend. Some root-level phase reports describe earlier versions.
+
 ## Architecture
 
 ```
@@ -131,4 +133,4 @@ See `appstore/SUBMISSION_CHECKLIST.md` for the complete step-by-step guide. Key 
 
 ## License
 
-Personal project -- not for public distribution.
+Source is shared for reference. No open-source license has been added to this repository.
