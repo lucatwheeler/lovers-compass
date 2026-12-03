@@ -1,3 +1,5 @@
+> **Historical draft — not a current privacy notice.** This document predates parts of the implementation, including optional Apple Push Notification service integration. It has not been reconciled with current hosting, message handling, or retention. Do not use it as a production privacy policy.
+
 # Love Compass - Privacy Policy
 
 **Last Updated:** March 13, 2026
